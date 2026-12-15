@@ -70,6 +70,7 @@ GitHub candidates are discovered automatically, checked for index-oriented metad
 | Docker MCP Catalog  | [hub.docker.com](https://hub.docker.com/)                |
 | FindMCP             | [findmcp.dev](https://findmcp.dev/)                      |
 | Glama               | [glama.ai/mcp](https://glama.ai/mcp)                     |
+| JustMCP             | [justmcp.openany.si](https://justmcp.openany.si/)        |
 | LobeHub Plugins     | [lobehub.com/plugins](https://lobehub.com/plugins)       |
 | MCP Directory       | [mcpdirectory.ai](https://www.mcpdirectory.ai/)          |
 | MCP Directory App   | [mcpdirectory.app](https://mcpdirectory.app/)            |
